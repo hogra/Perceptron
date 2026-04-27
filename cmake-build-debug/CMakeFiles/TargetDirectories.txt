@@ -1,0 +1,4 @@
+C:/Users/Hogra/CLionProjects/practics/cmake-build-debug/CMakeFiles/your_target.dir
+C:/Users/Hogra/CLionProjects/practics/cmake-build-debug/CMakeFiles/neural_net.dir
+C:/Users/Hogra/CLionProjects/practics/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Hogra/CLionProjects/practics/cmake-build-debug/CMakeFiles/rebuild_cache.dir

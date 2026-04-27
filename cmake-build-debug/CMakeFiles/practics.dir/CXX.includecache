@@ -1,0 +1,26 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/Hogra/CLionProjects/practics/main.cpp
+iostream
+-
+tools.h
+C:/Users/Hogra/CLionProjects/practics/tools.h
+
+C:/Users/Hogra/CLionProjects/practics/tools.h
+iostream
+-
+fstream
+-
+string
+-
+sstream
+-
+algorithm
+-
+
